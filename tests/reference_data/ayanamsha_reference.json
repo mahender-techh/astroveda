@@ -1,0 +1,30 @@
+
+{
+  "reference_name": "Astroveda Standard Lahiri Reference Dataset",
+  "version": "1.0",
+  "source": "Swiss Ephemeris official documentation",
+  "references": [
+    {
+      "id": "lahiri_1956_standard",
+      "date_tt": "1956-03-21T00:00:00",
+      "julian_day_tt": 2435553.5,
+      "ayanamsha_degrees": 23.25018277777778,
+      "ayanamsha_dms": "23:15:00.658",
+      "convention": "revised_standard_lahiri",
+      "nutation_status": "true_reference",
+      "precision_arcseconds": 0.001,
+      "source_note": "IAE revised Standard Lahiri reference"
+    },
+    {
+      "id": "lahiri_j2000_mean",
+      "date_tt": "2000-01-01T12:00:00",
+      "julian_day_tt": 2451545.0,
+      "ayanamsha_degrees": 23.85709233333333,
+      "ayanamsha_dms": "23:51:25.5324",
+      "convention": "standard_lahiri",
+      "nutation_status": "mean_no_nutation",
+      "precision_arcseconds": 0.0001,
+      "source_note": "Swiss Ephemeris documentation, IAE 2019 comparison"
+    }
+  ]
+}
