@@ -371,24 +371,48 @@ def calculate_d24(longitude):
 
 def calculate_d27(longitude):
     """
-    Saptavimsamsa.
+    Saptavimshamsa (D27).
 
-    Movable signs: Aries
-    Fixed signs: Cancer
-    Dual signs: Libra
+    Parashari elemental starting-sign convention:
+
+    Fire  signs: Aries
+    Earth signs: Cancer
+    Air   signs: Libra
+    Water signs: Capricorn
     """
 
     sign_index = get_sign_index(longitude)
-    modality = get_sign_modality(sign_index)
 
-    starting_signs = {
-        "movable": 0,
-        "fixed": 3,
-        "dual": 6,
+    element_starting_signs = {
+        "fire": 0,
+        "earth": 3,
+        "air": 6,
+        "water": 9,
     }
 
+    sign_elements = {
+        0: "fire",    # Aries
+        1: "earth",   # Taurus
+        2: "air",     # Gemini
+        3: "water",   # Cancer
+        4: "fire",    # Leo
+        5: "earth",   # Virgo
+        6: "air",     # Libra
+        7: "water",   # Scorpio
+        8: "fire",    # Sagittarius
+        9: "earth",   # Capricorn
+        10: "air",    # Aquarius
+        11: "water",  # Pisces
+    }
+
+    element = sign_elements[sign_index]
+
+    starting_sign = element_starting_signs[element]
+
     return calculate_equal_varga(
-        longitude, 27, starting_signs[modality]
+        longitude,
+        27,
+        starting_sign
     )
 
 
@@ -512,19 +536,20 @@ def calculate_d45(longitude):
 
 def calculate_d60(longitude):
     """
-    Shashtiamsa:
-    Odd signs start from Aries.
-    Even signs start from Libra.
+    Shashtiamsa (D60).
+
+    Count all 60 divisions sequentially from
+    the original natal sign itself.
+
+    Each division = 0.5 degrees.
     """
 
     sign_index = get_sign_index(longitude)
 
-    starting_sign = (
-        0 if sign_index % 2 == 0 else 6
-    )
-
     return calculate_equal_varga(
-        longitude, 60, starting_sign
+        longitude,
+        60,
+        sign_index
     )
 
 

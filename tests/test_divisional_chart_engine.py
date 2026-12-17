@@ -375,11 +375,12 @@ def test_d60_odd_sign_starts_from_aries():
     assert result["rashi_index"] == 0
 
 
-def test_d60_even_sign_starts_from_libra():
+def test_d60_even_sign_starts_from_original_sign():
 
     result = calculate_d60(30.0)
 
-    assert result["rashi_index"] == 6
+    assert result["rashi_index"] == 1
+    assert result["division_number"] == 1
 
 
 # ============================================================
@@ -873,3 +874,28 @@ def test_d45_uses_correct_starting_signs():
     assert calculate_d45(0.0)["rashi_index"] == 0
     assert calculate_d45(30.0)["rashi_index"] == 4
     assert calculate_d45(60.0)["rashi_index"] == 8
+
+
+
+def test_d60_odd_sign_starts_from_original_sign():
+
+    result = calculate_d60(0.0)
+
+    assert result["rashi_index"] == 0
+    assert result["division_number"] == 1
+
+
+def test_d60_even_sign_starts_from_original_sign():
+
+    result = calculate_d60(30.0)
+
+    assert result["rashi_index"] == 1
+    assert result["division_number"] == 1
+
+
+def test_d60_counts_divisions_sequentially():
+
+    result = calculate_d60(30.5)
+
+    assert result["rashi_index"] == 2
+    assert result["division_number"] == 2
