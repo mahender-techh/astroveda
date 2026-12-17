@@ -64,6 +64,12 @@ from app.calculations.vedic.d1_chart_engine import (
     calculate_d1_chart,
 )
 
+
+
+from app.calculations.vedic.vimshottari_dasha_engine import (
+    calculate_vimshottari_dasha,
+)
+
 from app.calculations.vedic.house_engine import (
     calculate_whole_sign_houses,
 )
@@ -71,7 +77,6 @@ from app.calculations.vedic.house_engine import (
 from app.calculations.vedic.house_lords import (
     calculate_house_lords,
 )
-
 
 # ============================================================
 # 1. INPUT VALIDATION
@@ -663,6 +668,17 @@ def generate_birth_chart(
         "COMPLETED - REQUIRES REFERENCE VALIDATION"
     )
 
+    # --------------------------------------------------------
+    # STEP 23: Calculate Vimshottari Dasha
+    # --------------------------------------------------------
+
+    chart["vimshottari_dasha"] = (
+        calculate_vimshottari_dasha(
+            d1_chart=chart,
+            birth_datetime=birth_datetime,
+            year_days=365.25,
+        )
+    )
     return chart
 
 

@@ -129,4 +129,93 @@ def test_generate_birth_chart_with_nine_grahas():
 
     assert chart["astronomy"]["selected_ayanamsha"] > 0
 
+    # --------------------------------------------------------
+    # 10. Validate Vimshottari Dasha integration
+    # --------------------------------------------------------
+
+    assert "vimshottari_dasha" in chart
+
+    dasha = chart["vimshottari_dasha"]
+
+    assert dasha["calculation"] == "Vimshottari Dasha"
+
+    # Verify that Dasha uses the actual D1 Moon longitude.
+
+    moon_longitude = next(
+        planet["sidereal_longitude"]
+        for planet in chart["planets"]
+        if planet["planet"] == "Moon"
+    )
+
+    assert dasha["moon_sidereal_longitude"] == moon_longitude
+
+    # Verify birth Mahadasha lord.
+
+    expected_dasha_lords = {
+        "Ketu",
+        "Venus",
+        "Sun",
+        "Moon",
+        "Mars",
+        "Rahu",
+        "Jupiter",
+        "Saturn",
+        "Mercury"
+    }
+
+    assert dasha["birth_mahadasha"] in expected_dasha_lords
+
+    assert (
+        dasha["birth_nakshatra_lord"]
+        == dasha["birth_mahadasha"]
+    )
+
+    # Verify birth Mahadasha balance.
+
+    assert dasha["birth_mahadasha_balance_years"] > 0
+
+    assert (
+        dasha["birth_mahadasha_balance_years"]
+        <= 20
+    )
+
+    # Verify complete Mahadasha sequence.
+
+    mahadashas = dasha["mahadashas"]
+
+    assert len(mahadashas) == 9
+
+    assert (
+        mahadashas[0]["lord"]
+        == dasha["birth_mahadasha"]
+    )
+
+    # Verify Mahadasha dates.
+
+    for mahadasha in mahadashas:
+
+        assert mahadasha["start_date"] < mahadasha["end_date"]
+
+        assert len(mahadasha["antardashas"]) >= 1
+
+        # Verify Antardasha dates.
+
+        for antardasha in mahadasha["antardashas"]:
+
+            assert (
+                antardasha["start_date"]
+                < antardasha["end_date"]
+            )
+
+    # Verify Mahadasha date continuity.
+
+    for index in range(len(mahadashas) - 1):
+
+        assert (
+            mahadashas[index]["end_date"]
+            == mahadashas[index + 1]["start_date"]
+        )
+
+    print("\nVIMSHOTTARI DASHA INTEGRATION TEST PASSED")
+
     print("\nCOMPLETE BIRTH CHART TEST PASSED")
