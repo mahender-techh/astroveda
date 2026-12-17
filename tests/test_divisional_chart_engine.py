@@ -34,6 +34,7 @@ from app.calculations.vedic.divisional_chart_engine import (
     calculate_d10,
     calculate_d30,
     calculate_d40,
+    calculate_d45,
     calculate_d60,
 )
 
@@ -787,3 +788,88 @@ def test_d30_handles_division_boundaries(longitude):
 # ============================================================
 # END OF ASTROVEDA DIVISIONAL CHART TESTS
 # ============================================================
+
+@pytest.mark.parametrize(
+    "sign_index, expected_sign",
+    [
+        (0, 0),   # Aries -> Aries
+        (1, 3),   # Taurus -> Cancer
+        (2, 6),   # Gemini -> Libra
+        (3, 9),   # Cancer -> Capricorn
+        (4, 0),   # Leo -> Aries
+        (5, 3),   # Virgo -> Cancer
+        (6, 6),   # Libra -> Libra
+        (7, 9),   # Scorpio -> Capricorn
+        (8, 0),   # Sagittarius -> Aries
+        (9, 3),   # Capricorn -> Cancer
+        (10, 6),  # Aquarius -> Libra
+        (11, 9),  # Pisces -> Capricorn
+    ],
+)
+def test_d27_element_starting_signs(
+    sign_index,
+    expected_sign,
+):
+    longitude = sign_index * 30.0 + 0.1
+
+    result = VARGA_CALCULATORS[27](longitude)
+
+    assert result["rashi_index"] == expected_sign
+
+
+# ============================================================
+# D45 AKSHAVEDAMSA TESTS
+# ============================================================
+
+@pytest.mark.parametrize(
+    "longitude, expected_sign",
+    [
+        # Movable signs start from Aries
+        (0.0, 0),
+        (1.0, 1),
+
+        # Fixed signs start from Leo
+        (30.0, 4),
+
+        # Dual signs start from Sagittarius
+        (60.0, 8),
+
+        # Cancer is movable
+        (90.0, 0),
+    ],
+)
+def test_d45_sign_allocation(longitude, expected_sign):
+
+    result = calculate_d45(longitude)
+
+    assert result["rashi_index"] == expected_sign
+    assert 0 <= result["degree_in_rashi"] < 30
+
+
+def test_d45_division_size():
+
+    result = calculate_d45(0.0)
+
+    assert result["division_size"] == pytest.approx(
+        30.0 / 45
+    )
+
+
+def test_d45_returns_all_45_divisions():
+
+    division_size = 30.0 / 45
+
+    for division in range(45):
+
+        longitude = (division + 0.5) * division_size
+
+        result = calculate_d45(longitude)
+
+        assert result["division_number"] == division + 1
+
+
+def test_d45_uses_correct_starting_signs():
+
+    assert calculate_d45(0.0)["rashi_index"] == 0
+    assert calculate_d45(30.0)["rashi_index"] == 4
+    assert calculate_d45(60.0)["rashi_index"] == 8
