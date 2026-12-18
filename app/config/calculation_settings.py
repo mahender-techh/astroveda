@@ -1,7 +1,7 @@
 
 # ============================================================
 # ASTROVEDA - CENTRAL CALCULATION SETTINGS
-# Version: 2.0
+# Version: 2.1
 #
 # Purpose:
 # Central configuration for all astrology calculations.
@@ -54,7 +54,18 @@ class AyanamshaSystem(str, Enum):
 
 
 # ============================================================
-# 3. AYANAMSHA MODE
+# 3. KP AYANAMSHA CONVENTION
+# ============================================================
+
+class KPConvention(str, Enum):
+
+    ORIGINAL_KP = "original_kp"
+
+    VP291 = "vp291"
+
+
+# ============================================================
+# 4. AYANAMSHA MODE
 # ============================================================
 
 class AyanamshaMode(str, Enum):
@@ -65,7 +76,7 @@ class AyanamshaMode(str, Enum):
 
 
 # ============================================================
-# 4. PRECESSION MODEL
+# 5. PRECESSION MODEL
 # ============================================================
 
 class PrecessionModel(str, Enum):
@@ -78,7 +89,7 @@ class PrecessionModel(str, Enum):
 
 
 # ============================================================
-# 5. NUTATION MODEL
+# 6. NUTATION MODEL
 # ============================================================
 
 class NutationModel(str, Enum):
@@ -91,7 +102,7 @@ class NutationModel(str, Enum):
 
 
 # ============================================================
-# 6. EPHEMERIS SOURCE
+# 7. EPHEMERIS SOURCE
 # ============================================================
 
 class EphemerisSource(str, Enum):
@@ -102,7 +113,7 @@ class EphemerisSource(str, Enum):
 
 
 # ============================================================
-# 7. LUNAR NODE MODE
+# 8. LUNAR NODE MODE
 # ============================================================
 
 class LunarNodeMode(str, Enum):
@@ -113,7 +124,7 @@ class LunarNodeMode(str, Enum):
 
 
 # ============================================================
-# 8. ZODIAC TYPE
+# 9. ZODIAC TYPE
 # ============================================================
 
 class ZodiacType(str, Enum):
@@ -124,7 +135,7 @@ class ZodiacType(str, Enum):
 
 
 # ============================================================
-# 9. HOUSE SYSTEM
+# 10. HOUSE SYSTEM
 # ============================================================
 
 class HouseSystem(str, Enum):
@@ -139,7 +150,7 @@ class HouseSystem(str, Enum):
 
 
 # ============================================================
-# 10. CHART DISPLAY STYLE
+# 11. CHART DISPLAY STYLE
 # ============================================================
 
 class ChartStyle(str, Enum):
@@ -152,7 +163,7 @@ class ChartStyle(str, Enum):
 
 
 # ============================================================
-# 11. CENTRAL CALCULATION SETTINGS
+# 12. CENTRAL CALCULATION SETTINGS
 # ============================================================
 
 @dataclass(frozen=True)
@@ -176,6 +187,14 @@ class CalculationSettings:
 
     ayanamsha_mode: AyanamshaMode = (
         AyanamshaMode.MEAN
+    )
+
+    # --------------------------------------------------------
+    # KP convention
+    # --------------------------------------------------------
+
+    kp_convention: KPConvention = (
+        KPConvention.ORIGINAL_KP
     )
 
     # --------------------------------------------------------
@@ -256,6 +275,8 @@ class CalculationSettings:
 
             "ayanamsha_mode": AyanamshaMode,
 
+            "kp_convention": KPConvention,
+
             "precession_model": PrecessionModel,
 
             "nutation_model": NutationModel,
@@ -333,6 +354,18 @@ class CalculationSettings:
                 "when ayanamsha_system is CUSTOM"
             )
 
+        # Validate KP convention selection
+
+        if (
+            self.ayanamsha_system != AyanamshaSystem.KP
+            and self.kp_convention != KPConvention.ORIGINAL_KP
+        ):
+
+            raise ValueError(
+                "KP convention can only be selected "
+                "when ayanamsha_system is KP"
+            )
+
         # Validate backend and ephemeris consistency
 
         if (
@@ -404,14 +437,14 @@ class CalculationSettings:
 
 
 # ============================================================
-# 12. DEFAULT ASTROVEDA PROFILE
+# 13. DEFAULT ASTROVEDA PROFILE
 # ============================================================
 
 DEFAULT_SETTINGS = CalculationSettings()
 
 
 # ============================================================
-# 13. STANDARD LAHIRI PROFILE
+# 14. STANDARD LAHIRI PROFILE
 # ============================================================
 
 def create_standard_lahiri_profile():
@@ -463,7 +496,7 @@ def create_standard_lahiri_profile():
 
 
 # ============================================================
-# 14. SWISS EPHEMERIS COMPATIBILITY PROFILE
+# 15. SWISS EPHEMERIS COMPATIBILITY PROFILE
 # ============================================================
 
 def create_swiss_ephemeris_profile():
@@ -507,7 +540,7 @@ def create_swiss_ephemeris_profile():
 
 
 # ============================================================
-# 15. SETTINGS SUMMARY
+# 16. SETTINGS SUMMARY
 # ============================================================
 
 def print_calculation_settings(settings):

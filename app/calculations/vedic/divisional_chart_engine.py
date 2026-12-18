@@ -840,14 +840,11 @@ def calculate_divisional_chart(
 def calculate_all_divisional_charts(d1_chart):
     """
     Calculates all 16 Shodasha Vargas.
-
-    Returns a dictionary keyed by D1, D2, D3 ... D60.
     """
 
     charts = {}
 
     for divisional_factor in SUPPORTED_VARGAS:
-
         chart = calculate_divisional_chart(
             d1_chart,
             divisional_factor

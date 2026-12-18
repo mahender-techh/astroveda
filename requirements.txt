@@ -1,0 +1,18 @@
+
+# ==================================================
+# ASTROVEDA - PYTHON DEPENDENCIES
+# Python 3.13
+# ==================================================
+
+# Numerical computing
+numpy==2.5.5
+
+# Astronomy calculations
+pyerfa==2.0.1.5
+skyfield==1.55
+
+# Excel import/export
+openpyxl==3.1.5
+
+# Testing
+pytest==9.2.0

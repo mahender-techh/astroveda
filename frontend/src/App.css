@@ -1,0 +1,1328 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap");
+
+/* =========================================
+   ASTROVEDA - COMPLETE APPLICATION STYLES
+========================================= */
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.app-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f7f7fb;
+  color: #25243a;
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+}
+
+/* =========================================
+   SIDEBAR
+========================================= */
+
+.sidebar {
+  width: 254px;
+  min-width: 254px;
+  min-height: 100vh;
+  background: #211b38;
+  color: white;
+  padding: 28px 18px;
+  display: flex;
+  flex-direction: column;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 8px 38px;
+}
+
+.brand-symbol {
+  width: 46px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #b18b51;
+  color: white;
+  border-radius: 13px;
+  font-size: 27px;
+}
+
+.brand h1 {
+  margin: 0;
+  font-size: 23px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  color: white;
+}
+
+.brand span {
+  display: block;
+  margin-top: 4px;
+  color: #bcb5d0;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.sidebar-heading {
+  color: #9289a9;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  padding: 0 12px;
+  margin-bottom: 15px;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  width: 100%;
+  border: none;
+  border-radius: 9px;
+  background: transparent;
+  padding: 13px 14px;
+  color: #d2cde0;
+  font-size: 13px;
+  text-align: left;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.nav-item:hover {
+  background: #342c50;
+  color: white;
+}
+
+.nav-item.active {
+  background: #b18b51;
+  color: white;
+  font-weight: 600;
+}
+
+.nav-icon {
+  width: 20px;
+  font-size: 19px;
+  text-align: center;
+}
+
+.sidebar-footer {
+  margin-top: auto;
+  padding: 22px 12px 5px;
+  border-top: 1px solid #403853;
+}
+
+.footer-symbol {
+  color: #c9a56e;
+  font-size: 27px;
+}
+
+.sidebar-footer p {
+  margin: 8px 0 4px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.sidebar-footer span,
+.sidebar-footer small {
+  display: block;
+  color: #a9a2b9;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.sidebar-footer small {
+  margin-top: 15px;
+}
+
+/* =========================================
+   MAIN CONTENT AND HEADER
+========================================= */
+
+.main-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.topbar {
+  min-height: 90px;
+  padding: 18px 38px;
+  background: white;
+  border-bottom: 1px solid #eae8f0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.breadcrumb {
+  margin: 0 0 7px;
+  color: #9994a8;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.topbar h2 {
+  margin: 0;
+  font-size: 21px;
+  font-weight: 650;
+  color: #25243a;
+}
+
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.system-status {
+  color: #625c70;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  background: #29a875;
+  border-radius: 50%;
+}
+
+.user-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #e9e1d5;
+  color: #795b35;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+.page-content {
+  width: 100%;
+  max-width: 1450px;
+  margin: 0 auto;
+  padding: 34px 38px;
+}
+
+/* =========================================
+   DASHBOARD WELCOME
+========================================= */
+
+.welcome-section {
+  min-height: 190px;
+  padding: 35px 40px;
+  border-radius: 15px;
+  background: linear-gradient(115deg, #302344, #57416b);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+.eyebrow {
+  color: #d5bd94;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin: 0 0 12px;
+}
+
+.welcome-section h1 {
+  font-size: 30px;
+  margin: 0 0 12px;
+  color: white;
+}
+
+.welcome-section p:not(.eyebrow) {
+  color: #ddd5e8;
+  font-size: 13px;
+  margin: 0;
+  line-height: 1.7;
+}
+
+.welcome-symbol {
+  color: #d3b47f;
+  font-size: 105px;
+  padding-right: 35px;
+  opacity: 0.8;
+}
+
+/* =========================================
+   DASHBOARD STATISTICS
+========================================= */
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 17px;
+  margin: 25px 0 34px;
+}
+
+.stat-card {
+  background: white;
+  border: 1px solid #eceaf1;
+  border-radius: 12px;
+  padding: 21px;
+  min-height: 140px;
+  box-shadow: 0 3px 12px rgba(35, 25, 60, 0.025);
+}
+
+.stat-icon {
+  display: inline-flex;
+  width: 34px;
+  height: 34px;
+  align-items: center;
+  justify-content: center;
+  background: #f4edf7;
+  color: #8a5ba3;
+  border-radius: 9px;
+  font-size: 18px;
+}
+
+.stat-card p {
+  color: #827d90;
+  font-size: 11px;
+  margin: 13px 0 5px;
+}
+
+.stat-card h3 {
+  font-size: 19px;
+  margin: 0 0 5px;
+  font-weight: 700;
+}
+
+.stat-card small {
+  color: #aaa5b4;
+  font-size: 10px;
+}
+
+/* =========================================
+   DASHBOARD FEATURES
+========================================= */
+
+.section-block {
+  margin-bottom: 28px;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.section-heading h2 {
+  font-size: 18px;
+  margin: 0 0 6px;
+}
+
+.section-heading p {
+  color: #918c9d;
+  font-size: 12px;
+  margin: 0;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.feature-card {
+  background: white;
+  border: 1px solid #eceaf1;
+  border-radius: 12px;
+  padding: 23px;
+  text-align: left;
+  cursor: pointer;
+  transition: 0.2s ease;
+  color: #25243a;
+}
+
+.feature-card:hover {
+  border-color: #b18b51;
+  transform: translateY(-3px);
+  box-shadow: 0 7px 20px rgba(35, 25, 60, 0.07);
+}
+
+.feature-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  background: #f5f0e7;
+  color: #a47a3d;
+  border-radius: 10px;
+  font-size: 23px;
+}
+
+.feature-card h3 {
+  margin: 17px 0 8px;
+  font-size: 15px;
+}
+
+.feature-card p {
+  color: #898496;
+  font-size: 12px;
+  line-height: 1.7;
+  margin: 0 0 17px;
+}
+
+.feature-link {
+  color: #98703c;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* =========================================
+   INFORMATION PANEL
+========================================= */
+
+.information-panel {
+  background: white;
+  border: 1px solid #eceaf1;
+  border-radius: 12px;
+  padding: 21px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.information-panel > div {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.information-icon {
+  font-size: 30px;
+  color: #b18b51;
+}
+
+.information-panel h3 {
+  font-size: 13px;
+  margin: 0 0 6px;
+}
+
+.information-panel p {
+  font-size: 11px;
+  color: #898496;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.engine-label {
+  white-space: nowrap;
+  font-size: 9px;
+  font-weight: 700;
+  color: #a27b45;
+  background: #f7f0e5;
+  padding: 9px 12px;
+  border-radius: 7px;
+}
+
+/* =========================================
+   KUNDALI FORM
+========================================= */
+
+.kundali-form-panel {
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 38px;
+  background: white;
+  border: 1px solid #ebe7f0;
+  border-radius: 18px;
+  box-shadow: 0 8px 35px rgba(37, 25, 58, 0.045);
+}
+
+.form-heading {
+  margin-bottom: 35px;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #eeeaf2;
+}
+
+.form-heading-icon {
+  display: inline-flex;
+  width: 48px;
+  height: 48px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 13px;
+  background: #f6f0e7;
+  color: #a47c42;
+  font-size: 27px;
+  margin-bottom: 15px;
+}
+
+.form-heading h2 {
+  font-size: 25px;
+  margin: 0 0 9px;
+}
+
+.form-heading p {
+  color: #898496;
+  font-size: 13px;
+  margin: 0;
+}
+
+.form-section {
+  margin-bottom: 30px;
+}
+
+.form-section h3 {
+  font-size: 15px;
+  margin: 0 0 20px;
+  color: #302344;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.form-section h3::before {
+  content: "";
+  width: 4px;
+  height: 19px;
+  background: #b18b51;
+  border-radius: 5px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 21px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.form-field label {
+  font-size: 12px;
+  font-weight: 650;
+  color: #514960;
+}
+
+.form-field input,
+.form-field select {
+  width: 100%;
+  min-height: 47px;
+  padding: 0 14px;
+  border: 1px solid #e4dfeb;
+  border-radius: 9px;
+  background: #fcfbfd;
+  color: #302344;
+  font-size: 13px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-field input:hover,
+.form-field select:hover {
+  border-color: #b9a6c9;
+}
+
+.form-field input:focus,
+.form-field select:focus {
+  outline: none;
+  border-color: #9473aa;
+  box-shadow: 0 0 0 3px rgba(148, 115, 170, 0.12);
+  background: white;
+}
+
+.form-field small {
+  color: #9690a0;
+  font-size: 10px;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-top: 25px;
+  border-top: 1px solid #eeeaf2;
+}
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.primary-button,
+.secondary-button {
+  min-height: 45px;
+  padding: 0 23px;
+  border-radius: 9px;
+  font-size: 12px;
+  font-weight: 650;
+  transition: 0.2s ease;
+}
+
+.primary-button {
+  background: #302344;
+  color: white;
+  border: 1px solid #302344;
+}
+
+.primary-button:hover:not(:disabled) {
+  background: #514067;
+  transform: translateY(-1px);
+}
+
+.primary-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.secondary-button {
+  background: white;
+  border: 1px solid #e2dce9;
+  color: #514960;
+}
+
+.secondary-button:hover {
+  background: #f7f4f9;
+}
+
+/* =========================================
+   FORM ERRORS AND RESULTS
+========================================= */
+
+.form-error {
+  margin: 18px 0;
+  padding: 13px 15px;
+  background: #fff2f1;
+  border: 1px solid #f4d0cc;
+  color: #a43e37;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.result-panel {
+  margin-top: 25px;
+  padding: 22px;
+  background: #f8f6fa;
+  border: 1px solid #e9e1ee;
+  border-radius: 12px;
+}
+
+.result-success {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 20px;
+}
+
+.result-success > span {
+  width: 37px;
+  height: 37px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #e2f5e9;
+  color: #23834c;
+  font-size: 20px;
+}
+
+.result-success h3 {
+  margin: 0 0 5px;
+  font-size: 14px;
+}
+
+.result-success p {
+  margin: 0;
+  color: #898496;
+  font-size: 11px;
+}
+
+.result-details {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.result-details p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 12px;
+  margin: 0;
+}
+
+.result-details strong {
+  min-width: 145px;
+  color: #514960;
+}
+
+.result-details span {
+  color: #302344;
+  overflow-wrap: anywhere;
+}
+
+/* =========================================
+   PLACEHOLDER PAGES
+========================================= */
+
+.placeholder-panel {
+  min-height: 420px;
+  background: white;
+  border: 1px solid #eceaf1;
+  border-radius: 14px;
+  padding: 60px 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.placeholder-icon {
+  font-size: 48px;
+  color: #b18b51;
+}
+
+.placeholder-panel h2 {
+  font-size: 23px;
+  margin: 18px 0 10px;
+}
+
+.placeholder-panel p {
+  max-width: 470px;
+  color: #898496;
+  font-size: 13px;
+  line-height: 1.8;
+  margin-bottom: 24px;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.page-footer {
+  padding: 25px 0 5px;
+  text-align: center;
+  color: #aaa5b4;
+  font-size: 10px;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1050px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .app-layout {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-width: 0;
+    min-height: auto;
+    padding: 15px;
+  }
+
+  .brand {
+    padding-bottom: 15px;
+  }
+
+  .sidebar-heading,
+  .sidebar-footer {
+    display: none;
+  }
+
+  .sidebar nav {
+    flex-direction: row;
+    overflow-x: auto;
+  }
+
+  .nav-item {
+    width: auto;
+    white-space: nowrap;
+    padding: 10px;
+  }
+
+  .topbar {
+    padding: 15px 20px;
+  }
+
+  .page-content {
+    padding: 20px;
+  }
+
+  .welcome-section {
+    padding: 25px;
+  }
+
+  .welcome-section h1 {
+    font-size: 23px;
+  }
+
+  .welcome-symbol {
+    font-size: 65px;
+    padding-right: 0;
+  }
+
+  .kundali-form-panel {
+    padding: 22px 17px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .form-actions button {
+    width: 100%;
+  }
+
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .information-panel {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 450px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .system-status {
+    display: none;
+  }
+
+  .welcome-symbol {
+    display: none;
+  }
+}
+
+/* =========================================
+   ASTROVEDA - KUNDALI CHART VIEWER
+========================================= */
+
+.chart-viewer {
+  margin-top: 30px;
+  padding: 26px;
+  background: #fff;
+  border: 1px solid #e9dfd2;
+  border-radius: 16px;
+}
+
+.chart-viewer-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.chart-viewer-heading h2 {
+  color: #38245d;
+  margin: 8px 0;
+  font-size: 26px;
+}
+
+.chart-viewer-heading p {
+  color: #777;
+  margin: 5px 0;
+}
+
+.chart-status {
+  background: #fff5e7;
+  color: #91601e;
+  padding: 9px 14px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.chart-controls {
+  display: flex;
+  gap: 35px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.chart-controls label {
+  display: block;
+  margin-bottom: 9px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #57436e;
+}
+
+.chart-toggle {
+  display: flex;
+  gap: 6px;
+}
+
+.chart-toggle button {
+  padding: 10px 16px;
+  border: 1px solid #ded2eb;
+  background: #fff;
+  color: #57436e;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.chart-toggle button.selected {
+  background: #54347e;
+  color: #fff;
+  border-color: #54347e;
+}
+
+.chart-paper {
+  max-width: 680px;
+  margin: 0 auto 30px;
+  padding: 15px;
+  background: #fffaf0;
+  border: 2px solid #b98b4b;
+  border-radius: 8px;
+}
+
+.chart-house-number {
+  display: block;
+  font-size: 11px;
+  color: #99723e;
+  margin-bottom: 5px;
+}
+
+.chart-rashi {
+  display: block;
+  color: #563477;
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+
+.chart-lord {
+  display: block;
+  font-size: 11px;
+  color: #777;
+  margin-bottom: 5px;
+}
+
+.chart-planets {
+  color: #30213f;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+/* North Indian chart grid */
+
+.north-chart {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(4, minmax(105px, 1fr));
+  gap: 0;
+  aspect-ratio: 1 / 1;
+  border: 2px solid #a87536;
+  background: #fffaf0;
+}
+
+.north-chart-cell {
+  min-width: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 7px;
+  border: 1px solid #c69b62;
+  overflow: hidden;
+}
+
+.north-empty {
+  background: #fffaf0;
+}
+
+.north-chart-center {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 25%;
+  height: 25%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: #f6ead6;
+  border: 1px solid #b98b4b;
+  border-radius: 50%;
+  color: #654225;
+  font-weight: 700;
+  font-size: 13px;
+  pointer-events: none;
+}
+
+/* South Indian chart grid */
+
+.south-chart {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(4, minmax(105px, 1fr));
+  aspect-ratio: 1 / 1;
+  border: 2px solid #a87536;
+  background: #fffaf0;
+}
+
+.south-chart-cell {
+  min-width: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 7px;
+  border: 1px solid #c69b62;
+  overflow: hidden;
+}
+
+.south-chart-center {
+  position: absolute;
+  left: 25%;
+  top: 25%;
+  width: 50%;
+  height: 50%;
+  background: #f6ead6;
+  border: 1px solid #b98b4b;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  color: #654225;
+  text-align: center;
+  font-size: 15px;
+}
+
+.chart-section-title {
+  margin: 30px 0 15px;
+}
+
+.chart-section-title h3 {
+  color: #38245d;
+  font-size: 20px;
+  margin-bottom: 6px;
+}
+
+.chart-section-title p {
+  color: #777;
+  font-size: 13px;
+}
+
+.planet-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.planet-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px;
+}
+
+.planet-table th {
+  padding: 13px 12px;
+  background: #54347e;
+  color: #fff;
+  text-align: left;
+  font-size: 13px;
+}
+
+.planet-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eee5f2;
+  color: #44354f;
+  font-size: 13px;
+}
+
+.planet-table tbody tr:nth-child(even) {
+  background: #faf7fc;
+}
+
+.planet-table tbody tr:hover {
+  background: #f2eafa;
+}
+
+.chart-error {
+  padding: 20px;
+  color: #a33;
+  background: #fff0f0;
+  border-radius: 8px;
+}
+
+@media (max-width: 650px) {
+  .chart-viewer {
+    padding: 14px;
+  }
+
+  .chart-paper {
+    padding: 7px;
+  }
+
+  .north-chart,
+  .south-chart {
+    grid-template-rows: repeat(4, minmax(75px, 1fr));
+  }
+
+  .chart-rashi {
+    font-size: 11px;
+  }
+
+  .chart-lord,
+  .chart-house-number {
+    font-size: 9px;
+  }
+
+  .chart-planets {
+    font-size: 10px;
+  }
+
+  .north-chart-center {
+    font-size: 9px;
+  }
+
+  .south-chart-center {
+    font-size: 11px;
+  }
+}
+
+/* =========================================
+   COMPACT KUNDALI FORM OVERRIDES
+   Original stylesheet preserved above.
+   Keep the existing two-column field layout.
+========================================= */
+.kundali-form-panel {
+  padding: 26px 30px;
+}
+
+.form-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 20px;
+  padding-bottom: 16px;
+}
+
+.form-heading-icon {
+  flex: 0 0 42px;
+  width: 42px;
+  height: 42px;
+  margin: 0;
+  font-size: 23px;
+}
+
+.form-heading h2 {
+  font-size: 22px;
+  margin-bottom: 5px;
+}
+
+.form-section {
+  margin-bottom: 19px;
+}
+
+.form-section h3 {
+  margin-bottom: 11px;
+  font-size: 13px;
+}
+
+.form-section h3::before {
+  height: 16px;
+}
+
+.form-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 18px;
+  row-gap: 11px;
+}
+
+.form-field {
+  gap: 5px;
+}
+
+.form-field label {
+  font-size: 11px;
+}
+
+.form-field input,
+.form-field select {
+  min-height: 39px;
+  padding: 0 11px;
+  font-size: 12px;
+}
+
+.form-field small {
+  font-size: 9px;
+}
+
+.form-actions {
+  padding-top: 16px;
+  gap: 10px;
+}
+
+.primary-button,
+.secondary-button {
+  min-height: 39px;
+  padding: 0 18px;
+}
+
+@media (max-width: 760px) {
+  .kundali-form-panel {
+    padding: 20px 16px;
+  }
+}
+
+@media (max-width: 520px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =========================================
+   KUNDALI HOUSE CONTENT
+   Shared by North and South Indian charts
+========================================= */
+
+.kundali-cell {
+  width: 100%;
+  min-width: 0;
+  color: #30213f;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+.rashi-box-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  margin-bottom: 3px;
+}
+
+.rashi-box-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  min-width: 0;
+}
+
+.placed-planet {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.placed-planet-name {
+  color: #30213f;
+  font-size: clamp(9px, 1.15vw, 12px);
+  line-height: 1.2;
+}
+
+.placed-planet-detail {
+  color: #51445d;
+  font-size: clamp(8px, 0.95vw, 10px);
+  line-height: 1.2;
+}
+
+.empty-planet {
+  color: #6d6258;
+  font-size: 11px;
+}
+
+.north-chart-house .chart-house-number {
+  display: block;
+  margin-bottom: 2px;
+  color: #99723e;
+  font-size: clamp(8px, 0.95vw, 10px);
+  line-height: 1.15;
+}
+
+.north-chart-house .chart-rashi {
+  display: block;
+  margin: 1px 0 2px;
+  color: #563477;
+  font-size: clamp(10px, 1.25vw, 13px);
+  line-height: 1.2;
+}
+
+.north-chart-house .chart-lord {
+  display: block;
+  margin: 1px 0 2px;
+  color: #777;
+  font-size: clamp(7px, 0.85vw, 9px);
+  line-height: 1.15;
+}
+
+.north-chart-house .placed-planet-name {
+  font-size: clamp(8px, 1vw, 11px);
+}
+
+.north-chart-house .placed-planet-detail {
+  font-size: clamp(7px, 0.85vw, 9px);
+}
+
+@media (max-width: 650px) {
+  .north-chart-house {
+    width: 29% !important;
+    max-height: 34% !important;
+    padding: 1px !important;
+  }
+
+  .north-chart-house .chart-house-number {
+    font-size: 7px;
+  }
+
+  .north-chart-house .chart-rashi {
+    font-size: 9px;
+  }
+
+  .north-chart-house .chart-lord,
+  .north-chart-house .placed-planet-detail {
+    font-size: 7px;
+  }
+
+  .north-chart-house .placed-planet-name {
+    font-size: 8px;
+  }
+}

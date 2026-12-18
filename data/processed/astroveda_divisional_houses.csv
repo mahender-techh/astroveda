@@ -1,0 +1,193 @@
+﻿chart_type,divisional_factor,house_number,rashi,rashi_index,house_lord,planets
+D1 Rashi,1,1,Kanya,5,Mercury,"[""Rahu""]"
+D1 Rashi,1,2,Tula,6,Venus,"[""Venus"", ""Mars""]"
+D1 Rashi,1,3,Vrischika,7,Mars,[]
+D1 Rashi,1,4,Dhanu,8,Jupiter,[]
+D1 Rashi,1,5,Makara,9,Saturn,"[""Moon""]"
+D1 Rashi,1,6,Kumbha,10,Saturn,[]
+D1 Rashi,1,7,Meena,11,Jupiter,"[""Ketu""]"
+D1 Rashi,1,8,Mesha,0,Mars,[]
+D1 Rashi,1,9,Vrishabha,1,Venus,[]
+D1 Rashi,1,10,Mithuna,2,Mercury,[]
+D1 Rashi,1,11,Karka,3,Moon,"[""Jupiter""]"
+D1 Rashi,1,12,Simha,4,Sun,"[""Sun"", ""Mercury"", ""Saturn""]"
+D2 Hora,2,1,Simha,4,Sun,"[""Moon"", ""Mercury"", ""Venus"", ""Mars"", ""Saturn""]"
+D2 Hora,2,2,Kanya,5,Mercury,[]
+D2 Hora,2,3,Tula,6,Venus,[]
+D2 Hora,2,4,Vrischika,7,Mars,[]
+D2 Hora,2,5,Dhanu,8,Jupiter,[]
+D2 Hora,2,6,Makara,9,Saturn,[]
+D2 Hora,2,7,Kumbha,10,Saturn,[]
+D2 Hora,2,8,Meena,11,Jupiter,[]
+D2 Hora,2,9,Mesha,0,Mars,[]
+D2 Hora,2,10,Vrishabha,1,Venus,[]
+D2 Hora,2,11,Mithuna,2,Mercury,[]
+D2 Hora,2,12,Karka,3,Moon,"[""Sun"", ""Jupiter"", ""Rahu"", ""Ketu""]"
+D3 Drekkana,3,1,Makara,9,Saturn,[]
+D3 Drekkana,3,2,Kumbha,10,Saturn,"[""Venus""]"
+D3 Drekkana,3,3,Meena,11,Jupiter,"[""Ketu""]"
+D3 Drekkana,3,4,Mesha,0,Mars,"[""Sun""]"
+D3 Drekkana,3,5,Vrishabha,1,Venus,[]
+D3 Drekkana,3,6,Mithuna,2,Mercury,[]
+D3 Drekkana,3,7,Karka,3,Moon,"[""Jupiter""]"
+D3 Drekkana,3,8,Simha,4,Sun,[]
+D3 Drekkana,3,9,Kanya,5,Mercury,"[""Moon"", ""Rahu""]"
+D3 Drekkana,3,10,Tula,6,Venus,"[""Mars""]"
+D3 Drekkana,3,11,Vrischika,7,Mars,[]
+D3 Drekkana,3,12,Dhanu,8,Jupiter,"[""Mercury"", ""Saturn""]"
+D4 Chaturthamsa,4,1,Meena,11,Jupiter,"[""Ketu""]"
+D4 Chaturthamsa,4,2,Mesha,0,Mars,[]
+D4 Chaturthamsa,4,3,Vrishabha,1,Venus,"[""Sun""]"
+D4 Chaturthamsa,4,4,Mithuna,2,Mercury,[]
+D4 Chaturthamsa,4,5,Karka,3,Moon,"[""Moon""]"
+D4 Chaturthamsa,4,6,Simha,4,Sun,[]
+D4 Chaturthamsa,4,7,Kanya,5,Mercury,"[""Rahu""]"
+D4 Chaturthamsa,4,8,Tula,6,Venus,"[""Mars"", ""Jupiter""]"
+D4 Chaturthamsa,4,9,Vrischika,7,Mars,"[""Mercury"", ""Saturn""]"
+D4 Chaturthamsa,4,10,Dhanu,8,Jupiter,[]
+D4 Chaturthamsa,4,11,Makara,9,Saturn,"[""Venus""]"
+D4 Chaturthamsa,4,12,Kumbha,10,Saturn,[]
+D7 Saptamsa,7,1,Mithuna,2,Mercury,[]
+D7 Saptamsa,7,2,Karka,3,Moon,[]
+D7 Saptamsa,7,3,Simha,4,Sun,[]
+D7 Saptamsa,7,4,Kanya,5,Mercury,"[""Ketu""]"
+D7 Saptamsa,7,5,Tula,6,Venus,"[""Mars"", ""Saturn""]"
+D7 Saptamsa,7,6,Vrischika,7,Mars,"[""Moon"", ""Mercury""]"
+D7 Saptamsa,7,7,Dhanu,8,Jupiter,"[""Venus""]"
+D7 Saptamsa,7,8,Makara,9,Saturn,[]
+D7 Saptamsa,7,9,Kumbha,10,Saturn,"[""Sun"", ""Jupiter""]"
+D7 Saptamsa,7,10,Meena,11,Jupiter,"[""Rahu""]"
+D7 Saptamsa,7,11,Mesha,0,Mars,[]
+D7 Saptamsa,7,12,Vrishabha,1,Venus,[]
+D9 Navamsa,9,1,Vrishabha,1,Venus,[]
+D9 Navamsa,9,2,Mithuna,2,Mercury,[]
+D9 Navamsa,9,3,Karka,3,Moon,"[""Moon"", ""Mercury"", ""Saturn""]"
+D9 Navamsa,9,4,Simha,4,Sun,"[""Ketu""]"
+D9 Navamsa,9,5,Kanya,5,Mercury,"[""Jupiter""]"
+D9 Navamsa,9,6,Tula,6,Venus,"[""Mars""]"
+D9 Navamsa,9,7,Vrischika,7,Mars,[]
+D9 Navamsa,9,8,Dhanu,8,Jupiter,"[""Sun""]"
+D9 Navamsa,9,9,Makara,9,Saturn,"[""Venus""]"
+D9 Navamsa,9,10,Kumbha,10,Saturn,"[""Rahu""]"
+D9 Navamsa,9,11,Meena,11,Jupiter,[]
+D9 Navamsa,9,12,Mesha,0,Mars,[]
+D10 Dasamsa,10,1,Tula,6,Venus,"[""Mars""]"
+D10 Dasamsa,10,2,Vrischika,7,Mars,[]
+D10 Dasamsa,10,3,Dhanu,8,Jupiter,"[""Mercury"", ""Saturn"", ""Ketu""]"
+D10 Dasamsa,10,4,Makara,9,Saturn,[]
+D10 Dasamsa,10,5,Kumbha,10,Saturn,"[""Venus""]"
+D10 Dasamsa,10,6,Meena,11,Jupiter,"[""Moon""]"
+D10 Dasamsa,10,7,Mesha,0,Mars,[]
+D10 Dasamsa,10,8,Vrishabha,1,Venus,"[""Sun"", ""Jupiter""]"
+D10 Dasamsa,10,9,Mithuna,2,Mercury,"[""Rahu""]"
+D10 Dasamsa,10,10,Karka,3,Moon,[]
+D10 Dasamsa,10,11,Simha,4,Sun,[]
+D10 Dasamsa,10,12,Kanya,5,Mercury,[]
+D12 Dwadasamsa,12,1,Meena,11,Jupiter,[]
+D12 Dwadasamsa,12,2,Mesha,0,Mars,"[""Ketu""]"
+D12 Dwadasamsa,12,3,Vrishabha,1,Venus,[]
+D12 Dwadasamsa,12,4,Mithuna,2,Mercury,"[""Sun""]"
+D12 Dwadasamsa,12,5,Karka,3,Moon,[]
+D12 Dwadasamsa,12,6,Simha,4,Sun,[]
+D12 Dwadasamsa,12,7,Kanya,5,Mercury,"[""Moon""]"
+D12 Dwadasamsa,12,8,Tula,6,Venus,"[""Jupiter"", ""Rahu""]"
+D12 Dwadasamsa,12,9,Vrischika,7,Mars,"[""Mars""]"
+D12 Dwadasamsa,12,10,Dhanu,8,Jupiter,[]
+D12 Dwadasamsa,12,11,Makara,9,Saturn,"[""Mercury"", ""Saturn""]"
+D12 Dwadasamsa,12,12,Kumbha,10,Saturn,"[""Venus""]"
+D16 Shodasamsa,16,1,Simha,4,Sun,"[""Jupiter""]"
+D16 Shodasamsa,16,2,Kanya,5,Mercury,[]
+D16 Shodasamsa,16,3,Tula,6,Venus,"[""Sun"", ""Venus""]"
+D16 Shodasamsa,16,4,Vrischika,7,Mars,[]
+D16 Shodasamsa,16,5,Dhanu,8,Jupiter,[]
+D16 Shodasamsa,16,6,Makara,9,Saturn,"[""Rahu"", ""Ketu""]"
+D16 Shodasamsa,16,7,Kumbha,10,Saturn,"[""Moon"", ""Saturn""]"
+D16 Shodasamsa,16,8,Meena,11,Jupiter,"[""Mercury""]"
+D16 Shodasamsa,16,9,Mesha,0,Mars,[]
+D16 Shodasamsa,16,10,Vrishabha,1,Venus,"[""Mars""]"
+D16 Shodasamsa,16,11,Mithuna,2,Mercury,[]
+D16 Shodasamsa,16,12,Karka,3,Moon,[]
+D20 Vimsamsa,20,1,Mithuna,2,Mercury,"[""Sun""]"
+D20 Vimsamsa,20,2,Karka,3,Moon,[]
+D20 Vimsamsa,20,3,Simha,4,Sun,"[""Mercury"", ""Saturn""]"
+D20 Vimsamsa,20,4,Kanya,5,Mercury,"[""Jupiter""]"
+D20 Vimsamsa,20,5,Tula,6,Venus,"[""Rahu"", ""Ketu""]"
+D20 Vimsamsa,20,6,Vrischika,7,Mars,[]
+D20 Vimsamsa,20,7,Dhanu,8,Jupiter,"[""Venus""]"
+D20 Vimsamsa,20,8,Makara,9,Saturn,[]
+D20 Vimsamsa,20,9,Kumbha,10,Saturn,[]
+D20 Vimsamsa,20,10,Meena,11,Jupiter,[]
+D20 Vimsamsa,20,11,Mesha,0,Mars,[]
+D20 Vimsamsa,20,12,Vrishabha,1,Venus,"[""Moon"", ""Mars""]"
+D24 Chaturvimsamsa,24,1,Karka,3,Moon,[]
+D24 Chaturvimsamsa,24,2,Simha,4,Sun,[]
+D24 Chaturvimsamsa,24,3,Kanya,5,Mercury,"[""Rahu"", ""Ketu""]"
+D24 Chaturvimsamsa,24,4,Tula,6,Venus,"[""Mars""]"
+D24 Chaturvimsamsa,24,5,Vrischika,7,Mars,"[""Moon""]"
+D24 Chaturvimsamsa,24,6,Dhanu,8,Jupiter,[]
+D24 Chaturvimsamsa,24,7,Makara,9,Saturn,"[""Jupiter""]"
+D24 Chaturvimsamsa,24,8,Kumbha,10,Saturn,[]
+D24 Chaturvimsamsa,24,9,Meena,11,Jupiter,[]
+D24 Chaturvimsamsa,24,10,Mesha,0,Mars,[]
+D24 Chaturvimsamsa,24,11,Vrishabha,1,Venus,"[""Sun"", ""Venus""]"
+D24 Chaturvimsamsa,24,12,Mithuna,2,Mercury,"[""Mercury"", ""Saturn""]"
+D27 Saptavimsamsa,27,1,Kanya,5,Mercury,"[""Venus""]"
+D27 Saptavimsamsa,27,2,Tula,6,Venus,"[""Rahu""]"
+D27 Saptavimsamsa,27,3,Vrischika,7,Mars,[]
+D27 Saptavimsamsa,27,4,Dhanu,8,Jupiter,"[""Mars""]"
+D27 Saptavimsamsa,27,5,Makara,9,Saturn,"[""Moon""]"
+D27 Saptavimsamsa,27,6,Kumbha,10,Saturn,[]
+D27 Saptavimsamsa,27,7,Meena,11,Jupiter,"[""Mercury"", ""Saturn""]"
+D27 Saptavimsamsa,27,8,Mesha,0,Mars,"[""Sun"", ""Ketu""]"
+D27 Saptavimsamsa,27,9,Vrishabha,1,Venus,[]
+D27 Saptavimsamsa,27,10,Mithuna,2,Mercury,[]
+D27 Saptavimsamsa,27,11,Karka,3,Moon,[]
+D27 Saptavimsamsa,27,12,Simha,4,Sun,"[""Jupiter""]"
+D30 Trimsamsa,30,1,Meena,11,Jupiter,[]
+D30 Trimsamsa,30,2,Mesha,0,Mars,"[""Mars""]"
+D30 Trimsamsa,30,3,Vrishabha,1,Venus,"[""Rahu"", ""Ketu""]"
+D30 Trimsamsa,30,4,Mithuna,2,Mercury,[]
+D30 Trimsamsa,30,5,Karka,3,Moon,[]
+D30 Trimsamsa,30,6,Simha,4,Sun,[]
+D30 Trimsamsa,30,7,Kanya,5,Mercury,"[""Jupiter""]"
+D30 Trimsamsa,30,8,Tula,6,Venus,"[""Sun""]"
+D30 Trimsamsa,30,9,Vrischika,7,Mars,[]
+D30 Trimsamsa,30,10,Dhanu,8,Jupiter,"[""Mercury"", ""Venus"", ""Saturn""]"
+D30 Trimsamsa,30,11,Makara,9,Saturn,"[""Moon""]"
+D30 Trimsamsa,30,12,Kumbha,10,Saturn,[]
+D40 Khavedamsa,40,1,Mithuna,2,Mercury,[]
+D40 Khavedamsa,40,2,Karka,3,Moon,"[""Mars""]"
+D40 Khavedamsa,40,3,Simha,4,Sun,"[""Venus"", ""Jupiter"", ""Saturn""]"
+D40 Khavedamsa,40,4,Kanya,5,Mercury,"[""Mercury""]"
+D40 Khavedamsa,40,5,Tula,6,Venus,[]
+D40 Khavedamsa,40,6,Vrischika,7,Mars,[]
+D40 Khavedamsa,40,7,Dhanu,8,Jupiter,[]
+D40 Khavedamsa,40,8,Makara,9,Saturn,"[""Moon""]"
+D40 Khavedamsa,40,9,Kumbha,10,Saturn,"[""Rahu"", ""Ketu""]"
+D40 Khavedamsa,40,10,Meena,11,Jupiter,[]
+D40 Khavedamsa,40,11,Mesha,0,Mars,"[""Sun""]"
+D40 Khavedamsa,40,12,Vrishabha,1,Venus,[]
+D45 Akshavedamsa,45,1,Vrischika,7,Mars,[]
+D45 Akshavedamsa,45,2,Dhanu,8,Jupiter,[]
+D45 Akshavedamsa,45,3,Makara,9,Saturn,"[""Sun""]"
+D45 Akshavedamsa,45,4,Kumbha,10,Saturn,"[""Saturn""]"
+D45 Akshavedamsa,45,5,Meena,11,Jupiter,"[""Mercury""]"
+D45 Akshavedamsa,45,6,Mesha,0,Mars,"[""Jupiter""]"
+D45 Akshavedamsa,45,7,Vrishabha,1,Venus,"[""Rahu"", ""Ketu""]"
+D45 Akshavedamsa,45,8,Mithuna,2,Mercury,[]
+D45 Akshavedamsa,45,9,Karka,3,Moon,"[""Mars""]"
+D45 Akshavedamsa,45,10,Simha,4,Sun,[]
+D45 Akshavedamsa,45,11,Kanya,5,Mercury,[]
+D45 Akshavedamsa,45,12,Tula,6,Venus,"[""Moon"", ""Venus""]"
+D60 Shashtiamsa,60,1,Mesha,0,Mars,[]
+D60 Shashtiamsa,60,2,Vrishabha,1,Venus,"[""Moon""]"
+D60 Shashtiamsa,60,3,Mithuna,2,Mercury,[]
+D60 Shashtiamsa,60,4,Karka,3,Moon,[]
+D60 Shashtiamsa,60,5,Simha,4,Sun,[]
+D60 Shashtiamsa,60,6,Kanya,5,Mercury,"[""Saturn"", ""Ketu""]"
+D60 Shashtiamsa,60,7,Tula,6,Venus,"[""Mercury"", ""Venus""]"
+D60 Shashtiamsa,60,8,Vrischika,7,Mars,"[""Jupiter""]"
+D60 Shashtiamsa,60,9,Dhanu,8,Jupiter,[]
+D60 Shashtiamsa,60,10,Makara,9,Saturn,[]
+D60 Shashtiamsa,60,11,Kumbha,10,Saturn,"[""Sun""]"
+D60 Shashtiamsa,60,12,Meena,11,Jupiter,"[""Mars"", ""Rahu""]"
